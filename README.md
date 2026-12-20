@@ -508,6 +508,8 @@ React Apollo allows you to fetch data from your GraphQL server and use it in bui
 
 React Apollo unlike many other tools in the React ecosystem requires no complex build setup to get up and running. As long as you have a GraphQL server you can get started building out your application with React immediately. React Apollo works out of the box with both create-react-app and React Native with a single install and with no extra hassle configuring Babel or other JavaScript tools.
 
+### [OpenVFX](https://github.com/open-era/OpenVFX) - TypeScript library for customizable 2D and 3D game visual effects.
+
 --------
 
 ## Application
